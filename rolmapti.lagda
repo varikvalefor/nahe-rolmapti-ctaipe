@@ -124,19 +124,10 @@ postulate
 \end{code}
 
 \subsection{le fancu co su'u mapti}
-
-\subsubsection{le fancu co su'u mapti}
 ni'o ro da zo'u ro de zo'u ga jo ctaipe lo mu'oi zoi.\ \AgdaPostulate{Mapti}\ .zoi.\ be da bei de gi da mapti de  .i tolsnuti fa le su'u ranji pe'a smuvrici
 
 \begin{code}
   Mapti : ∀ {a b} → {A : Set a} → {B : Set b} → A → B → Set (a ⊔ b)
-\end{code}
-
-\subsubsection{le fancu co su'u tolmapti}
-ni'o ro da zo'u ro de zo'u ga jo ctaipe lo mu'oi zoi.\ \AgdaPostulate{Mapti}\ .zoi.\ be da bei de gi da tolmapti de\sds  .i tolsnuti fa le su'u ranji pe'a smuvrici
-
-\begin{code}
-  Tolmapti : ∀ {a b} → {A : Set a} → {B : Set b} → A → B → Set (a ⊔ b)
 \end{code}
 
 \subsection{le se ctaipe be lo sambau}
