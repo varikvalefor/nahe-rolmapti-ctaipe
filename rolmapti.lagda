@@ -134,7 +134,7 @@ ni'o ro da zo'u ro de zo'u ga jo ga je mapti fa lo mu'oi zoi.\ \AgdaRecord{Mapti
 For all \B b, for all \B c, if-and-only-if \AgdaRecord{MaptiR} \B b \B c is appropriate, and a proof of \AgdaPostulate{Mapti} \B b \B c exists, then \B b is appropriate for \B c.  Being vague is intentional.
 
 \begin{code}
-record MaptiR {a b : Level.Level}
+record MaptiR {a b}
               (A : Set a)
               (B : A → Set b) :
               Set (Level.suc a ⊔ Level.suc b) where
