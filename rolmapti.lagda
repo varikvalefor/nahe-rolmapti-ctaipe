@@ -150,7 +150,7 @@ Mapti : ∀ {a b} → {A : Set a} → {B : A → Set b}
       → (x : A)
       → B x
       → Set (a ⊔ b)
-Mapti ⦃ M ⦄ x z = MaptiR.Mapti M x z
+Mapti ⦃ M ⦄ = MaptiR.Mapti M
 \end{code}
 
 \subsection{le se ctaipe pe lo su'u frili / The Types regarding Being Easy}
