@@ -96,6 +96,13 @@
 	ni'o la .varik.\ cu ciksi bau la'oi .Agda.\ fe le se ctaipe be fi tu'a vo'a fe le su'u lo no sambau cu mapti lo ro co'e\dots kei fi tu'a vo'a / VARIK defines (via Agda) the proof (under the context/assumptions/postulates of VARIK) of that no programming language is appropriate for all things.
 \end{abstract}
 
+\section{le su'u na cpedu lo nu tugni / That Agreeing is Not Requested}
+\paragraph{la .lojban.}
+ni'o la .varik.\ cu pilno lo velcki be lo ctaipe lo nu vo'a ciksi lo ve jinvi be ri\sds  .i cumki fa lo nu cinri fa lo ve jinvi\sds  .i ku'i na sarcu fa lo nu tugni la .varik.\ ja cu smimlu la .varik.\ tu'a lo co'e ja cmuzilkri\sds  .i cumki fa lo nu mapti la .varik.\ jenai lo prenu jenai du be ri
+
+\paragraph{English}
+VARIK uses (for explaining the reasoning/epistemology of VARIK) definitions of proofs.  A thing which is possible is that the epistemology/reasoning is interesting.  But agreeing (with VARIK) or resembling (in axiom/opinion stuff) is not necessary.  That (a thing is appropriate for VARIK and is not appropriate for prenu which are not VARIK) is possible.
+
 \section{le vrici / The Miscellaneous}
 
 \begin{code}
@@ -289,4 +296,10 @@ mfm om lm = Σ.proj₂ onj $ li'armi-jmifrili _ lm _
 na-rolmapti : ¬_ $ Σ Sambau $ λ s → (p : ProgaTadji) → Mapti s p
 na-rolmapti = λ (s , r) → mfm (r Obf) $ r Li'armi
 \end{code}
+
+\section{le pinka / Comments}
+\paragraph{la .lojban.}
+ni'o la .varik.\ cu co'e ja jivni le du'u lo su'o sambau cu mapti lo su'o prenu je cu na'e mapti lo su'o prenu jenai du be ri\sds kei je le du'u lo smuni bangu cu smimlu
+
+VARIK opines/whatever that some programming languages are appropriate for some prenu $x$ and are non-appropriate for some prenu which is not $x$.  Additionally, VARIK opines/whatever that semantic languages are similar.
 \end{document}
