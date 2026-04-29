@@ -108,6 +108,7 @@ VARIK uses (for explaining the reasoning/epistemology of VARIK) definitions of p
 \begin{code}
 open import Level
   using (
+    suc;
     _⊔_
   )
 open import Function
@@ -137,7 +138,7 @@ For all \B b, for all \B c, if-and-only-if \AgdaRecord{MaptiR} \B b \B c is appr
 record MaptiR {a b}
               (A : Set a)
               (B : A → Set b) :
-              Set (Level.suc a ⊔ Level.suc b) where
+              Set (suc a ⊔ suc b) where
   field
     Mapti : (x : A) → B x → Set (a ⊔ b)
 
