@@ -105,12 +105,17 @@ open import Level
   )
 open import Function
   using (
+    _∘_;
     _$_
   )
 open import Data.Product
   using (
     _,_;
     Σ
+  )
+open import Relation.Unary
+  using (
+    _⊆_
   )
 open import Relation.Nullary
   using (
@@ -139,6 +144,18 @@ Mapti : ∀ {a b} → {A : Set a} → {B : A → Set b}
       → B x
       → Set (a ⊔ b)
 Mapti ⦃ M ⦄ x z = MaptiR.Mapti M x z
+\end{code}
+
+\subsection{le se ctaipe pe lo su'u frili / The Types regarding Being Easy}
+\paragraph{la .lojban.}
+ni'o ro da zo'u ga jo ctaipe lo me'oi .\AgdaPostulate{Jmifrili}.\ be da gi frili fa lo nu jimpe fi da
+
+\paragraph{la .lojban.}
+For all \B d, a proof of \AgdaPostulate{Jmifrili} \B d exists iff understanding about \B d is easy.
+
+\begin{code}
+postulate
+  Jmifrili : ∀ {a} → {A : Set a} → A → Set a
 \end{code}
 
 \section{le se ctaipe be lo sambau / The Type of Programming Languages}
@@ -203,6 +220,49 @@ instance
   progaMaptiR = record {Mapti = PMapti}
 \end{code}
 
+\section{le se ctaipe be lo samselpla / The Types of Source Code}
+\paragraph{la .lojban.}
+ni'o ro da zo'u lo me'oi .\AgdaPostulate{Samselpla}.\ be da cu se ctaipe lo samselpla je te gerna be da
+
+\paragraph{English}
+For all \B s, \AgdaPostulate{Samselpla} \B s is the type of source code which is grammatical with regard to the grammar of \B s.
+
+\begin{code}
+postulate
+  Samselpla : Sambau → Set
+\end{code}
+
+\section{lo se sruma be fi lo sambau joi lo samselpla / Assumptions/Postulates regarding Programming Languages and Source Code}
+
+\subsection{tu'a la'oi .\AgdaPostulate{Obf}.}
+\paragraph{la .lojban.}
+ni'o la .varik.\ cu krici ja jinvi le du'u ro da poi ke'a sambau zo'u ga naja da mapti la'oi .\AgdaPostulate{Obf}.\ gi su'o da poi ke'a te gerna da zo'u na'e frili fa lo nu jimpe fi da
+
+\paragraph{English}
+VARIK belives/opines/whatever that for all programming languages $s$, if $s$ is in accordance with \AgdaPostulate{Obf}, then some thing (which is grammatical with regard to $s$) $p$ exists such that understanding about $p$ is not easy.
+
+\begin{code}
+postulate
+  obf-na-jmifrili : (s : Sambau)
+                  → Mapti s Obf
+                  → Σ (Samselpla s) $ ¬_ ∘ Jmifrili
+\end{code}
+
+\subsection{tu'a la'oi .\AgdaPostulate{Li'armi}.}
+\paragraph{la .lojban.}
+ni'o la .varik.\ cu krici ja jinvi le du'u ro da poi ke'a sambau zo'u ga naja da mapti la'oi .\AgdaPostulate{Li'armi}.\ gi ro da poi ke'a te gerna da zo'u frili fa lo nu jimpe fi da
+
+\paragraph{English}
+VARIK belives/opines/whatever that for all programming languages $s$, if $s$ is in accordance with \AgdaPostulate{Li'armi}, then for every thing (which is grammatical with regard to $s$) $p$, understanding about $p$ is easy.
+
+\begin{code}
+postulate
+  li'armi-jmifrili : (s : Sambau)
+                   → Mapti s Li'armi
+                   → (x : Samselpla s)
+                   →  Jmifrili x
+\end{code}
+
 \section{la'o zoi.\ \F{mfm}\ .zoi.}
 \subsubsection{la .lojban.}
 ni'o la'oi .\F{mfm}.\ ctaipe le su'u lo ro sambau cu mapti lo nu me'oi .obfuscate. kei naja cu na'e lo jai li'armi kei noi ke'a se krici ja se jinvi la .varik.  .i ku'i na cfila fa lo ka ce'u toltu'i
@@ -217,8 +277,10 @@ CLARIFICATION.  VARIK opines/whatever that for all programming languages $x$, if
 \subsubsection{le velcki / The Definition}
 
 \begin{code}
-postulate
-  mfm : {s : Sambau} → Mapti s Obf → ¬_ $ Mapti s Li'armi
+mfm : {s : Sambau} → Mapti s Obf → ¬_ $ Mapti s Li'armi
+mfm om lm = Σ.proj₂ onj $ li'armi-jmifrili _ lm _
+  where
+  onj = obf-na-jmifrili _ om
 \end{code}
 
 \section{le ctaipe / The Proof}
