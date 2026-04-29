@@ -120,10 +120,6 @@ open import Data.Product
     _,_;
     Σ
   )
-open import Relation.Unary
-  using (
-    _⊆_
-  )
 open import Relation.Nullary
   using (
     ¬_
