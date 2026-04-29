@@ -220,7 +220,7 @@ postulate
   PMapti : Sambau → ProgaTadji → Set
 
 instance
-  progaMaptiR : MaptiR Sambau (λ _ → ProgaTadji)
+  progaMaptiR : MaptiR Sambau $ λ _ → ProgaTadji
   progaMaptiR = record {Mapti = PMapti}
 \end{code}
 
