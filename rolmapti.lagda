@@ -93,7 +93,7 @@
 
 \begin{abstract}
 	\noindent
-	ni'o la .varik.\ cu ciksi bau la'oi .Agda.\ fe le se ctaipe be le su'u lo no sambau cu mapti lo ro co'e\dots kei fi tu'a vo'a / VARIK defines (via Agda) the proof of that no programming language is appropriate for all things.
+	ni'o la .varik.\ cu ciksi bau la'oi .Agda.\ fe le se ctaipe be fi tu'a vo'a fe le su'u lo no sambau cu mapti lo ro co'e\dots kei fi tu'a vo'a / VARIK defines (via Agda) the proof (under the context/assumptions/postulates of VARIK) of that no programming language is appropriate for all things.
 \end{abstract}
 
 \section{le vrici / The Miscellaneous}
