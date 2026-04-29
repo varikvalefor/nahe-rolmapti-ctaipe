@@ -118,24 +118,30 @@ open import Relation.Nullary
   )
 \end{code}
 
-\section{le me'oi .postulate.\ / The \AgdaKeyword{postulate}s}
-
-\begin{code}
-postulate
-\end{code}
-
-\subsection{le fancu co su'u mapti / The Appropriateness Function}
+\section{le fancu co su'u mapti / The Appropriateness Function}
 \paragraph{la .lojban.}
-ni'o ro da zo'u ro de zo'u ga jo ctaipe lo mu'oi zoi.\ \AgdaPostulate{Mapti}\ .zoi.\ be da bei de gi da mapti de  .i tolsnuti fa le su'u ranji pe'a smuvrici
+ni'o ro da zo'u ro de zo'u ga jo ga je mapti fa lo mu'oi zoi.\ \AgdaRecord{MaptiR}\ .zoi.\ be da bei de gi ctaipe lo mu'oi zoi.\ \AgdaPostulate{Mapti}\ .zoi.\ be da bei de gi da mapti de  .i tolsnuti fa le su'u ranji pe'a smuvrici
 
 \paragraph{English}
-For all \B b, for all \B c, a proof of \AgdaPostulate{Mapti} \B b \B c exists iff \B b is appropriate for \B c.  Being vague is intentional.
+For all \B b, for all \B c, if-and-only-if \AgdaRecord{MaptiR} \B b \B c is appropriate, and a proof of \AgdaPostulate{Mapti} \B b \B c exists, then \B b is appropriate for \B c.  Being vague is intentional.
 
 \begin{code}
-  Mapti : ∀ {a b} → {A : Set a} → {B : Set b} → A → B → Set (a ⊔ b)
+record MaptiR {a b : Level.Level}
+              (A : Set a)
+              (B : A → Set b) :
+              Set (Level.suc a ⊔ Level.suc b) where
+  field
+    Mapti : (x : A) → B x → Set (a ⊔ b)
+
+Mapti : ∀ {a b} → {A : Set a} → {B : A → Set b}
+      → ⦃ MaptiR A B ⦄
+      → (x : A)
+      → B x
+      → Set (a ⊔ b)
+Mapti ⦃ M ⦄ x z = MaptiR.Mapti M x z
 \end{code}
 
-\subsection{le se ctaipe be lo sambau / The Type of Computer Programs}
+\section{le se ctaipe be lo sambau / The Type of Programming Languages}
 \paragraph{la .lojban.}
 ni'o lo ro co'e cu sambau jo cu ctaipe la'oi .\AgdaPostulate{Sambau}.
 
@@ -143,10 +149,11 @@ ni'o lo ro co'e cu sambau jo cu ctaipe la'oi .\AgdaPostulate{Sambau}.
 \AgdaPostulate{Sambau} is the type of computer programs.
 
 \begin{code}
+postulate
   Sambau : Set
 \end{code}
 
-\subsection{la'oi .\AgdaPostulate{ProgaTadji}.}
+\section{la'oi .\AgdaPostulate{ProgaTadji}.}
 \paragraph{la .lojban.}
 ni'o lo ro co'e cu ctaipe la'oi .\AgdaPostulate{ProgaTadji}.\ jo ke cu co'e ja cu tadji lo su'u zbasu lo proga kei ja cu klesi lo'i proga\sds  .i ranji pe'a smuvrici ki' uzo'e joi le su'u la .varik.\ na birti lo du'u xu kau na'e me'oi .isomorphic.
 
@@ -180,7 +187,23 @@ For all programming languages $p$, $p$ ``fits'' \AgdaPostulate{Li'armi} if and o
   Li'armi : ProgaTadji
 \end{code}
 
-\subsection{la'o zoi.\ \F{mfm}\ .zoi.}
+\section{zo'e je le su'u mapti fancu pe lo sambau joi lo tadji}
+\paragraph{la .lojban.}
+ni'o ro da zo'u ro de zo'u ctaipe lo mu'oi zoi.\ \AgdaPostulate{PMapti}\ .zoi. be d abei de gi da jai filri'a lo nu ciksi fo lo mapti be de  .i la'oi .\F{progaMaptiR}.\ jai filri'a tu'a la'oi .\AgdaPostulate{PMapti}.
+
+\paragraph{English}
+For all \B x, for all \B z, a proof of \AgdaPostulate{PMapti} \B x \B z\ exists iff \B x facilitates writing definitions which are in accordance with \B z.  \F{progaMaptiR} facilitates using \AgdaPostulate{PMapti}.
+
+\begin{code}
+postulate
+  PMapti : Sambau → ProgaTadji → Set
+
+instance
+  progaMaptiR : MaptiR Sambau (λ _ → ProgaTadji)
+  progaMaptiR = record {Mapti = PMapti}
+\end{code}
+
+\section{la'o zoi.\ \F{mfm}\ .zoi.}
 \subsubsection{la .lojban.}
 ni'o la'oi .\F{mfm}.\ ctaipe le su'u lo ro sambau cu mapti lo nu me'oi .obfuscate. kei naja cu na'e lo jai li'armi kei noi ke'a se krici ja se jinvi la .varik.  .i ku'i na cfila fa lo ka ce'u toltu'i
 
@@ -194,6 +217,7 @@ CLARIFICATION.  VARIK opines/whatever that for all programming languages $x$, if
 \subsubsection{le velcki / The Definition}
 
 \begin{code}
+postulate
   mfm : {s : Sambau} → Mapti s Obf → ¬_ $ Mapti s Li'armi
 \end{code}
 
