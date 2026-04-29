@@ -287,7 +287,7 @@ mfm om lm = Σ.proj₂ onj $ li'armi-jmifrili _ lm _
 
 \begin{code}
 na-rolmapti : ¬_ $ Σ Sambau $ λ s → (p : ProgaTadji) → Mapti s p
-na-rolmapti = λ (s , r) → mfm (r Obf) $ r Li'armi
+na-rolmapti (s , r) = mfm (r Obf) $ r Li'armi
 \end{code}
 
 \section{le pinka / Comments}
