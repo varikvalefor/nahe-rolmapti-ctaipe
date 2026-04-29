@@ -85,17 +85,18 @@
 
 \newcommand\sds{\spacefactor\sfcode`.\ \space}
 
-\title{le ctaipe be le su'u lo no sambau cu mapti lo ro co'e}
+\title{le ctaipe be le su'u lo no sambau cu mapti lo ro co'e / The Proof of that No Programming Language is Appropriate for All Things}
 \author{la .varik.\ .VALefor.}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-	ni'o la .varik.\ cu ciksi bau la'oi .Agda.\ fe le se ctaipe be le su'u lo no sambau cu mapti lo ro co'e\dots kei fi tu'a vo'a
+	\noindent
+	ni'o la .varik.\ cu ciksi bau la'oi .Agda.\ fe le se ctaipe be le su'u lo no sambau cu mapti lo ro co'e\dots kei fi tu'a vo'a / VARIK defines (via Agda) the proof of that no programming language is appropriate for all things.
 \end{abstract}
 
-\section{le vrici}
+\section{le vrici / The Miscellaneous}
 
 \begin{code}
 open import Level
@@ -117,70 +118,89 @@ open import Relation.Nullary
   )
 \end{code}
 
-\section{le me'oi .postulate.}
+\section{le me'oi .postulate.\ / The \AgdaKeyword{postulate}s}
 
 \begin{code}
 postulate
 \end{code}
 
-\subsection{le fancu co su'u mapti}
+\subsection{le fancu co su'u mapti / The Appropriateness Function}
+\paragraph{la .lojban.}
 ni'o ro da zo'u ro de zo'u ga jo ctaipe lo mu'oi zoi.\ \AgdaPostulate{Mapti}\ .zoi.\ be da bei de gi da mapti de  .i tolsnuti fa le su'u ranji pe'a smuvrici
+
+\paragraph{English}
+For all \B b, for all \B c, a proof of \AgdaPostulate{Mapti} \B b \B c exists iff \B b is appropriate for \B c.  Being vague is intentional.
 
 \begin{code}
   Mapti : ∀ {a b} → {A : Set a} → {B : Set b} → A → B → Set (a ⊔ b)
 \end{code}
 
-\subsection{le se ctaipe be lo sambau}
+\subsection{le se ctaipe be lo sambau / The Type of Computer Programs}
+\paragraph{la .lojban.}
 ni'o lo ro co'e cu sambau jo cu ctaipe la'oi .\AgdaPostulate{Sambau}.
+
+\paragraph{English}
+\AgdaPostulate{Sambau} is the type of computer programs.
 
 \begin{code}
   Sambau : Set
 \end{code}
 
 \subsection{la'oi .\AgdaPostulate{ProgaTadji}.}
+\paragraph{la .lojban.}
 ni'o lo ro co'e cu ctaipe la'oi .\AgdaPostulate{ProgaTadji}.\ jo ke cu co'e ja cu tadji lo su'u zbasu lo proga kei ja cu klesi lo'i proga\sds  .i ranji pe'a smuvrici ki' uzo'e joi le su'u la .varik.\ na birti lo du'u xu kau na'e me'oi .isomorphic.
+
+\paragraph{English}
+\AgdaPostulate{ProgaTadji} is the type of methods/paradigms/approaches/whatever (of writing computer programs)\ldots or classes of computer programs.  The justification of being vague is relevant to that (VARIK is not certain about whether the things are not isomorphic).
 
 \begin{code}
   ProgaTadji : Set
 \end{code}
 
 \subsection{la'oi .\AgdaPostulate{Obf}.}
+\subsubsection{la .lojban.}
 ni'o ro da poi ke'a proga zo'u ga jo da mapti la'oi .\AgdaPostulate{Obf}.\ gi lo nu nandu fa lo nu jimpe fi da cu se troci lo prenu je ke zbasu be da je cu cfari
 
-.i si'a ro da poi ke'a sambau zo'u ga jo ctaipe lo me'oi .\AgdaPostulate{Mapti}.\ be da bei la'oi .\AgdaPostulate{Obf}.\ gi da mapti je filri'a lo nu zbasu lo se me'oi .obfuscate.\ je proga
+.i si'au ro da poi ke'a sambau zo'u ga jo ctaipe lo me'oi .\AgdaPostulate{Mapti}.\ be da bei la'oi .\AgdaPostulate{Obf}.\ gi da mapti je filri'a lo nu zbasu lo se me'oi .obfuscate.\ je proga
+\subsubsection{English}
+For all programming languages \B p, a proof of \AgdaPostulate{Mapti} \B p exists if-and-only-if $p$ ``fits'' facilitates writing stuff which is obfuscated.
 
 \begin{code}
   Obf : ProgaTadji
 \end{code}
 
 \subsection{la'oi .\AgdaPostulate{Obf}.}
-ni'o ro da poi ke'a proga zo'u ga jo da mapti la'oi .\AgdaPostulate{Li'armi}.\ gi lia'rmi fa tu'a lo ro te gerna be da
+\paragraph{la .lojban}
+ni'o ro da poi ke'a sambau zo'u ga jo da mapti la'oi .\AgdaPostulate{Li'armi}.\ gi lia'rmi fa tu'a lo ro te gerna be da
+
+\paragraph{English}
+For all programming languages $p$, $p$ ``fits'' \AgdaPostulate{Li'armi} if and only if all things which are grammatical with regard to $p$ are obvious.
 
 \begin{code}
   Li'armi : ProgaTadji
 \end{code}
 
 \subsection{la'o zoi.\ \F{mfm}\ .zoi.}
-ni'o la'oi .\F{mfm}.\ ctaipe le su'u lo ro sambau cu mapti lo nu me'oi .obfuscate. kei naja cu tolmapti lo jai li'armi kei noi ke'a se krici ja se jinvi la .varik.  .i ku'i na cfila fa lo ka ce'u toltu'i
+\subsubsection{la .lojban.}
+ni'o la'oi .\F{mfm}.\ ctaipe le su'u lo ro sambau cu mapti lo nu me'oi .obfuscate. kei naja cu na'e lo jai li'armi kei noi ke'a se krici ja se jinvi la .varik.  .i ku'i na cfila fa lo ka ce'u toltu'i
 
 .i sa'u nai ru'e la .varik.\ cu co'e ja jinvi le du'u ro da poi ke'a sambau zo'u ga naja frili cumki fa lo nu su'o de zo'u ga je gerna da de gi su'o di zo'u ga je li'armi fa lo du'u de jai rinka di gi de na jai rinka de gi jitfa fa le du'u da mapti lo li'armi co'e jenai zo'e
+
+\subsubsection{English}
+\F{mfm} is a proof of that (for all programming languages $x$, $x$ is appropriate for obfuscating only if $p$ is not appropriate for some thing which is obvious) (which is opined by VARIK).  But disagreeing is not a flaw.
+
+CLARIFICATION.  VARIK opines/whatever that for all programming languages $x$, if a thing which is feasible is that (some thing $t$ is grammatical with regard to $x$ such that some action $a$ exists such that that ($t$ causes $a$ is obvious), but $t$ does not cause $a$), then a thing which is false is that $x$ is only appropriate for obvious stuff.
+
+\subsubsection{le velcki / The Definition}
 
 \begin{code}
   mfm : {s : Sambau} → Mapti s Obf → ¬_ $ Mapti s Li'armi
 \end{code}
 
-\section{la'oi .\F{Rolmapti}.}
-ni'o ro da poi ke'a sambau zo'u ga jo ctaipe lo me'oi .\F{Rolmapti}.\ be da gi da mapti lo ro tadji be tu'a lo proga
+\section{le ctaipe / The Proof}
 
 \begin{code}
-Rolmapti : Sambau → Set
-Rolmapti s = (p : ProgaTadji) → Mapti s p
-\end{code}
-
-\section{le ctaipe}
-
-\begin{code}
-na-rolmapti : ¬_ $ Σ Sambau Rolmapti
+na-rolmapti : ¬_ $ Σ Sambau $ λ s → (p : ProgaTadji) → Mapti s p
 na-rolmapti = λ (s , r) → mfm (r Obf) $ r Li'armi
 \end{code}
 \end{document}
