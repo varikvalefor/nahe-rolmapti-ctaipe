@@ -274,12 +274,8 @@ postulate
 \subsubsection{la .lojban.}
 ni'o la'oi .\F{mfm}.\ ctaipe le su'u lo ro sambau cu mapti lo nu me'oi .obfuscate. kei naja cu na'e lo jai li'armi kei noi ke'a se krici ja se jinvi la .varik.  .i ku'i na cfila fa lo ka ce'u toltu'i
 
-.i sa'u nai ru'e la .varik.\ cu co'e ja jinvi le du'u ro da poi ke'a sambau zo'u ga naja frili cumki fa lo nu su'o de zo'u ga je gerna da de gi su'o di zo'u ga je li'armi fa lo du'u de jai rinka di gi de na jai rinka de gi jitfa fa le du'u da mapti lo li'armi co'e jenai zo'e
-
 \subsubsection{English}
 \F{mfm} is a proof of that (for all programming languages $x$, $x$ is appropriate for obfuscating only if $p$ is not appropriate for some thing which is obvious) (which is opined by VARIK).  But disagreeing is not a flaw.
-
-CLARIFICATION.  VARIK opines/whatever that for all programming languages $x$, if a thing which is feasible is that (some thing $t$ is grammatical with regard to $x$ such that some action $a$ exists such that that ($t$ causes $a$ is obvious), but $t$ does not cause $a$), then a thing which is false is that $x$ is only appropriate for obvious stuff.
 
 \subsubsection{le velcki / The Definition}
 
