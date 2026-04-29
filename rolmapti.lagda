@@ -247,7 +247,7 @@ VARIK belives/opines/whatever that for all programming languages $s$, if $s$ is 
 
 \begin{code}
 postulate
-  obf-na-jmifrili : (s : Sambau)
+  obf-na-jmifrili : {s : Sambau}
                   → Mapti s Obf
                   → Σ (Samselpla s) $ ¬_ ∘ Jmifrili
 \end{code}
@@ -280,7 +280,7 @@ ni'o la'oi .\F{mfm}.\ ctaipe fi tu'a la .varik.\ fe le su'u lo ro sambau cu mapt
 mfm : {s : Sambau} → Mapti s Obf → ¬_ $ Mapti s Li'armi
 mfm om lm = Σ.proj₂ onj $ li'armi-jmifrili lm _
   where
-  onj = obf-na-jmifrili _ om
+  onj = obf-na-jmifrili om
 \end{code}
 
 \section{le ctaipe / The Proof}
