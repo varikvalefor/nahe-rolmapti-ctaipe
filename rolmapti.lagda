@@ -269,10 +269,10 @@ postulate
 
 \section{la'o zoi.\ \F{mfm}\ .zoi.}
 \subsubsection{la .lojban.}
-ni'o la'oi .\F{mfm}.\ ctaipe fi tu'a la .varik.\ fe le su'u lo ro sambau cu mapti lo nu me'oi .obfuscate. kei naja cu na'e lo jai li'armi kei noi ke'a se krici ja se jinvi la .varik.  .i ku'i na cfila fa lo ka ce'u toltu'i
+ni'o la'oi .\F{mfm}.\ ctaipe fi tu'a la .varik.\ fe le su'u lo ro sambau cu mapti lo nu me'oi .obfuscate. kei naja cu na'e lo jai li'armi kei noi ke'a se krici ja se jinvi la .varik.  .i ku'i na cfila fa lo ka ce'u toltu'i  .i la .varik.\ na cpedu ja djica lo nu panra vo'a
 
 \subsubsection{English}
-\F{mfm} is a proof (under the stuff which is believed/opined/accepted by VARIK) of that (for all programming languages $x$, $x$ is appropriate for obfuscating only if $p$ is not appropriate for some thing which is obvious) (which is opined by VARIK).  But disagreeing is not a flaw.
+\F{mfm} is a proof (under the stuff which is believed/opined/accepted by VARIK) of that (for all programming languages $x$, $x$ is appropriate for obfuscating only if $p$ is not appropriate for some thing which is obvious) (which is opined by VARIK).  But disagreeing is not a flaw.  VARIK does not request or desire that VARIK is resembled.
 
 \subsubsection{le velcki / The Definition}
 
