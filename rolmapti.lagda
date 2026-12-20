@@ -267,7 +267,7 @@ postulate
                    →  Jmifrili x
 \end{code}
 
-\section{la'o zoi.\ \F{mfm}\ .zoi.}
+\section{la'oi .\F{mfm}.}
 \subsubsection{la .lojban.}
 ni'o la'oi .\F{mfm}.\ ctaipe fi tu'a la .varik.\ fe le su'u lo ro sambau cu mapti lo nu me'oi .obfuscate. kei naja cu na'e lo jai li'armi kei noi ke'a se krici ja se jinvi la .varik.  .i ku'i na cfila fa lo ka ce'u toltu'i  .i la .varik.\ na cpedu ja djica lo nu panra vo'a
 
