@@ -197,7 +197,7 @@ For all programming languages \B p, a proof of \AgdaPostulate{Mapti} \B p exists
   Obf : ProgaTadji
 \end{code}
 
-\subsection{la'oi .\AgdaPostulate{Obf}.}
+\subsection{la'oi .\AgdaPostulate{Li'armi}.}
 \paragraph{la .lojban}
 ni'o ro da poi ke'a sambau zo'u ga jo da mapti la'oi .\AgdaPostulate{Li'armi}.\ gi lia'rmi fa tu'a lo ro te gerna be da
 
