@@ -181,6 +181,9 @@ ni'o lo ro co'e cu ctaipe la'oi .\AgdaPostulate{ProgaTadji}.\ jo ke cu co'e ja c
 \paragraph{English}
 \AgdaPostulate{ProgaTadji} is the type of methods/paradigms/approaches/whatever (of writing computer programs)\ldots or classes of computer programs.  The justification of being vague is relevant to that (VARIK is not certain about whether the things are not isomorphic).
 
+\paragraph{le velcki / the definition}
+${}$
+
 \begin{code}
   ProgaTadji : Set
 \end{code}
