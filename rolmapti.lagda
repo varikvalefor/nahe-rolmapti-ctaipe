@@ -288,7 +288,7 @@ mfm om lm = Σ.proj₂ onj $ li'armi-jmifrili lm _
 ni'o sa'u la'o zoi.\ \F{na-rolmapti}\ .zoi.\ ctaipe fi zo'e pe le papri fe le su'u lo no sambau cu mapti lo ro proga tadji
 
 \paragraph{English}
-SIMPLIFICATION.\@  \f{na-rolmapti} is a proof (under the assumptions/ideas of the paper) of that (no programming language $p$ exists such that $p$ is appropriate for all paradigms/styles).
+SIMPLIFICATION.\@  \F{na-rolmapti} is a proof (under the assumptions/ideas of the paper) of that (no programming language $p$ exists such that $p$ is appropriate for all paradigms/styles).
 
 \paragraph{le velcki / The Definition}
 
