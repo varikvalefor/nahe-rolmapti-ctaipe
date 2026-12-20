@@ -190,6 +190,7 @@ ni'o lo ro co'e cu ctaipe la'oi .\AgdaPostulate{ProgaTadji}.\ jo ke cu co'e ja c
 ni'o ro da poi ke'a proga zo'u ga jo da mapti la'oi .\AgdaPostulate{Obf}.\ gi lo nu nandu fa lo nu jimpe fi da cu se troci lo prenu je ke zbasu be da je cu cfari
 
 .i si'au ro da poi ke'a sambau zo'u ga jo ctaipe lo me'oi .\AgdaPostulate{Mapti}.\ be da bei la'oi .\AgdaPostulate{Obf}.\ gi da mapti je filri'a lo nu zbasu lo se me'oi .obfuscate.\ je proga
+
 \subsubsection{English}
 For all programming languages \B p, a proof of \AgdaPostulate{Mapti} \B p exists if-and-only-if $p$ ``fits'' facilitates writing stuff which is obfuscated.
 
