@@ -194,6 +194,8 @@ ni'o ro da poi ke'a proga zo'u ga jo da mapti la'oi .\AgdaPostulate{Obf}.\ gi lo
 \subsubsection{English}
 For all programming languages \B p, a proof of \AgdaPostulate{Mapti} \B p exists if-and-only-if $p$ ``fits'' facilitates writing stuff which is obfuscated.
 
+\subsubsection{le velcki / The Definition}
+
 \begin{code}
   Obf : ProgaTadji
 \end{code}
