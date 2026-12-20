@@ -231,6 +231,9 @@ ni'o ro da zo'u lo me'oi .\AgdaPostulate{Samselpla}.\ be da cu se ctaipe lo sams
 \paragraph{English}
 For all \B s, \AgdaPostulate{Samselpla} \B s is the type of source code which is grammatical with regard to the grammar of \B s.
 
+\paragraph{le velcki / The Definition}
+${}$
+
 \begin{code}
 postulate
   Samselpla : Sambau → Set
