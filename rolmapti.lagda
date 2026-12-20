@@ -204,6 +204,9 @@ ni'o ro da poi ke'a sambau zo'u ga jo da mapti la'oi .\AgdaPostulate{Li'armi}.\ 
 \paragraph{English}
 For all programming languages $p$, $p$ ``fits'' \AgdaPostulate{Li'armi} if and only if all things which are grammatical with regard to $p$ are obvious.
 
+\paragraph{le velcki / the definition}
+${}$
+
 \begin{code}
   Li'armi : ProgaTadji
 \end{code}
