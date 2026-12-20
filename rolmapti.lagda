@@ -290,6 +290,8 @@ ni'o sa'u la'o zoi.\ \F{na-rolmapti}\ .zoi.\ ctaipe fi zo'e pe le papri fe le su
 \paragraph{English}
 SIMPLIFICATION.\@  \f{na-rolmapti} is a proof (under the assumptions/ideas of the paper) of that (no programming language $p$ exists such that $p$ is appropriate for all paradigms/styles).
 
+\paragraph{le velcki / The Definition}
+
 \begin{code}
 na-rolmapti : ¬_ $ Σ Sambau $ λ s → (p : ProgaTadji) → Mapti s p
 na-rolmapti (_ , r) = mfm (r Obf) $ r Li'armi
