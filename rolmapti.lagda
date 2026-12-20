@@ -321,7 +321,7 @@ na-rolmapti (_ , r) = mfm (r Obf) $ r Li'armi
 
 \section{le pinka / Comments}
 \paragraph{la .lojban.}
-ni'o la .varik.\ cu co'e ja jivni le du'u lo su'o sambau cu mapti lo su'o prenu je cu na'e mapti lo su'o prenu jenai du be ri\sds kei je le du'u lo smuni bangu cu smimlu
+ni'o la .varik.\ cu co'e ja jinvi le du'u lo su'o sambau cu mapti lo su'o prenu je cu na'e mapti lo su'o prenu jenai du be ri\sds kei je le du'u lo smuni bangu cu smimlu
 
 VARIK opines/whatever that some programming languages are appropriate for some prenu $x$ and are non-appropriate for some prenu which is not $x$.  Additionally, VARIK opines/whatever that semantic languages are similar.
 \end{document}
