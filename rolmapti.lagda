@@ -245,6 +245,9 @@ ni'o la .varik.\ cu krici ja jinvi le du'u ro da poi ke'a sambau zo'u ga naja da
 \paragraph{English}
 VARIK belives/opines/whatever that for all programming languages $s$, if $s$ is in accordance with \AgdaPostulate{Obf}, then some thing (which is grammatical with regard to $s$) $p$ exists such that understanding about $p$ is not easy.
 
+\paragraph{le velcki / The Definition}
+${}$
+
 \begin{code}
 postulate
   obf-na-jmifrili : {s : Sambau}
