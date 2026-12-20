@@ -215,6 +215,9 @@ ni'o ro da zo'u ro de zo'u ctaipe lo mu'oi zoi.\ \AgdaPostulate{PMapti}\ .zoi. b
 \paragraph{English}
 For all \B x, for all \B z, a proof of \AgdaPostulate{PMapti} \B x \B z\ exists iff \B x facilitates writing definitions which are in accordance with \B z.  \F{progaMaptiR} facilitates using \AgdaPostulate{PMapti}.
 
+\paragraph{le velcki / The Definition}
+${}$
+
 \begin{code}
 postulate
   PMapti : Sambau → ProgaTadji → Set
