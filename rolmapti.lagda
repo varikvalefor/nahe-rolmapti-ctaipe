@@ -259,6 +259,9 @@ ni'o la .varik.\ cu krici ja jinvi le du'u ro da poi ke'a sambau zo'u ga naja da
 \paragraph{English}
 VARIK belives/opines/whatever that for all programming languages $s$, if $s$ is in accordance with \AgdaPostulate{Li'armi}, then for every thing (which is grammatical with regard to $s$) $p$, understanding about $p$ is easy.
 
+\paragraph{le velcki / The Definition}
+${}$
+
 \begin{code}
 postulate
   li'armi-jmifrili : {s : Sambau}
